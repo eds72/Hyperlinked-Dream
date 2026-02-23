@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Treasure Hunt Adventure</title>
+<style>
+        body {
+            font-family: 'Georgia', serif;
+            background-image: url(Images/Ocean\ Background.png);
+            background-size: cover;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            cursor: url('Images/Cursor.png'), default;
+        }
+
+        /* --- TOP BANNER SECTION --- */
+        .banner-wrapper {
+            position: relative; /* Allows text to sit on top */
+            width: 80%;
+            max-width: 800px;
+            margin-bottom: 5px;
+            text-align: center;
+        }
+
+        .banner-image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .banner-title {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%); /* Centers the text perfectly */
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 4rem); /* Responsive text size */
+            color: #3e2723;
+            text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.7);
+            white-space: nowrap;
+            font-weight: bold;
+        }
+     .map-container {
+            position: relative;
+            width: 100%;
+            max-width: 1100px; 
+            margin-top: auto;
+            padding: 15px;
+        }
+
+        .map-image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* --- THE INVISIBLE HOTSPOTS --- */
+        .hotspot {
+            position: absolute;
+            display: block;
+            z-index: 10;
+            /* DEBUG MODE: Change 0 to 0.4 to see the boxes while testing */
+            background-color: rgba(255, 0, 0, 0); 
+            cursor: pointer;
+        }
+
+        /* Coordinates for Mountains */
+        .spot-mountain {
+            top: 0%;
+            left: 10%;
+            width: 25%;
+            height: 20%;
+        }
+
+        /* Coordinates for Cabin */
+        .spot-cabin {
+            top: 48%;
+            left: 15%;
+            width: 14%;
+            height: 22%;
+        }
+
+        /* Coordinates for Island */
+        .spot-island {
+            top: 48%;
+            left: 61%;
+            width: 12%;
+            height: 19%;
+        }
+
+        .spot-forest {
+            top: 10%;
+            left: 40%;
+            width: 30%;
+            height: 30%;
+        }
+
+        .spot-cave {
+            top: 70%;
+            left: 70%;
+            width: 30%;
+            height: 20%;
+        }
+
+        .footer-text {
+            margin-top: 10px;
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #ffffff;
+            /*background: #efebe9;*/
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+     <div class="banner-wrapper">
+        <img src="Images/Title Banner Treasure Hunt.png" alt="Title Banner" class="banner-image">
+        <h1 class="banner-title">TREASURE HUNT</h1>
+    </div>
+
+    <div class="map-container">
+        <img src="Images/Map.png" alt="Map" class="map-image">
+        <a href="Mountain.htm" class="hotspot spot-mountain" title="Explore the Mountains"></a>
+        <a href="Cabin.htm" class="hotspot spot-cabin" title="Visit the Cabin"></a>
+        <a href="Island.htm" class="hotspot spot-island" title="Sail to the Island"></a>
+        <a href="Cave.htm" class="hotspot spot-cave"
+        title="Explore the caves"></a>
+        <a href="Forest.htm" class="hotspot spot-forest"
+        title="Walk in the forest"></a>
+    </div>
+
+    <div class="footer-text">
+        Discover the map by clicking on it
+    </div>
+
+</body>
+</html>

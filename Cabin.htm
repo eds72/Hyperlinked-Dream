@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Treasure Hunt Adventure</title>
+<style>
+        body {
+            font-family: 'Georgia', serif;
+            background-image: url(Images/Cabin.png);
+            background-size: cover;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            cursor: url('Images/Cursor.png'), default;
+        }
+
+        /* --- TOP BANNER SECTION --- */
+        .banner-wrapper {
+            position: relative; /* Allows text to sit on top */
+            width: 80%;
+            max-width: 800px;
+            margin-bottom: 5px;
+            text-align: center;
+        }
+
+        .banner-image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .banner-title {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%); /* Centers the text perfectly */
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 4rem); /* Responsive text size */
+            color: #3e2723;
+            text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.7);
+            white-space: nowrap;
+            font-weight: bold;
+        }
+
+/* --- THE TRANSPARENT CONTENT BOX --- */
+        .content-box {
+            background-color: rgba(114, 114, 114, 0.75); /* White with 75% opacity */
+            backdrop-filter: blur(5px); /* Optional: blurs background slightly for readability */
+            padding: 40px;
+            border-radius: 25px; /* Rounded corners */
+            max-width: 600px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            margin-bottom: 50px;
+        }
+
+        .content-box h2 {
+            color: #ffffff;
+            margin-top: 0;
+        }
+
+        .content-box p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            color: #ffffff;
+        }
+
+ /* --- THE INVISIBLE HOTSPOTS --- */
+        .hotspot {
+            position: absolute;
+            display: block;
+            z-index: 10;
+            /* DEBUG MODE: Change 0 to 0.4 to see the boxes while testing */
+            background-color: rgba(255, 0, 0, 0); 
+            cursor: pointer;
+        }
+
+    /* New Banner Hotspot: Covers the whole banner area */
+        .spot-banner {
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 50px; /* Optional: matches the curved shape of many banners */
+        }
+
+    </style>
+</head>
+<body>
+     <div class="banner-wrapper">
+        <img src="Images/Title Banner Treasure Hunt.png" alt="Title Banner" class="banner-image">
+        <a href="index.html" class="hotspot spot-banner"
+        title="Home Banner"></a>
+        <h1 class="banner-title">TREASURE HUNT</h1>
+    </div>
+
+    <div class="content-box">
+        <h2>Memory</h2>
+        <p>
+           My first memory of the internet was to play on videogame websites and keep playing them for hours. I don't remember the names of those websites but it was super fun.
+        </p>
+    </div>
+
+</body>
+</html>

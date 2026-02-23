@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Treasure Hunt Adventure</title>
+<style>
+        body {
+            font-family: 'Georgia', serif;
+            background-image: url(Images/Island.png);
+            background-size: cover;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            cursor: url('Images/Cursor.png'), default;
+        }
+
+        /* --- TOP BANNER SECTION --- */
+        .banner-wrapper {
+            position: relative; /* Allows text to sit on top */
+            width: 80%;
+            max-width: 800px;
+            margin-bottom: 5px;
+            text-align: center;
+        }
+
+        .banner-image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .banner-title {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%); /* Centers the text perfectly */
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 4rem); /* Responsive text size */
+            color: #3e2723;
+            text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.7);
+            white-space: nowrap;
+            font-weight: bold;
+        }
+
+        /* --- NEW TREASURE SECTION --- */
+        .chest-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1; /* Pushes content to the middle of the screen */
+            text-align: center;
+        }
+
+        .subtitle {
+            font-size: 2.5rem;
+            color: #ffffff;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+            margin-bottom: 20px;
+            font-weight: bold;
+            background-color: rgba(62, 39, 35, 0.6); /* Subtle dark background for readability */
+            padding: 10px 30px;
+            border-radius: 15px;
+        }
+
+        .chest-image {
+            width: 90%;
+            max-width: 500px;
+            height: auto;
+            border-radius: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .chest-image:hover {
+            transform: scale(1.05); /* Fun "pop" effect when hovering */
+        }
+
+        /* --- THE INVISIBLE HOTSPOTS --- */
+        .hotspot {
+            position: absolute;
+            display: block;
+            z-index: 10;
+            /* DEBUG MODE: Change 0 to 0.4 to see the boxes while testing */
+            background-color: rgba(255, 0, 0, 0); 
+            cursor: pointer;
+        }
+
+    /* New Banner Hotspot: Covers the whole banner area */
+        .spot-banner {
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 50px; /* Optional: matches the curved shape of many banners */
+        }
+
+    </style>
+</head>
+<body>
+     <div class="banner-wrapper">
+        <img src="Images/Title Banner Treasure Hunt.png" alt="Title Banner" class="banner-image">
+        <a href="index.html" class="hotspot spot-banner"
+        title="Home Banner"></a>
+        <h1 class="banner-title">TREASURE HUNT</h1>
+    </div>
+
+    <div class="treasure-content">
+        <h2 class="subtitle">You found the treasure!</h2>
+        
+        <img src="Images/Chest.png" alt="Chest" class="chest-image">
+    </div>
+
+</body>
+</html>
